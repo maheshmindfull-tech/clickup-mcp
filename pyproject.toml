@@ -7,15 +7,14 @@ requires-python = ">=3.12"
 dependencies = [
     "workers-py",
     "workers-runtime-sdk",
-    "mcp>=1.9.0",
     "httpx>=0.28.0",
-    "pydantic>=2.10.0",
 ]
 
 [dependency-groups]
 dev = [
     "pytest>=8.3.0",
     "pytest-asyncio>=0.25.0",
+    "pydantic>=2.10.0",
 ]
 
 [tool.pytest.ini_options]
